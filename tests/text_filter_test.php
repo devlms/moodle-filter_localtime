@@ -16,6 +16,7 @@
 
 namespace filter_localtime;
 
+#[\PHPUnit\Framework\Attributes\CoversClass(\filter_localtime\text_filter::class)]
 /**
  * Tests for the local time filter.
  *

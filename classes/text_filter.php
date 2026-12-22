@@ -28,7 +28,8 @@ namespace filter_localtime;
  */
 class text_filter extends \core_filters\text_filter {
     /** @var string The tag: date, time, optional IANA zone. */
-    const PATTERN = '~\{localtime\s+(\d{4}-\d{2}-\d{2})\s+(\d{1,2}:\d{2})(?:\s+([A-Za-z_]+(?:/[A-Za-z0-9_+\-]+){0,2}))?\s*\}~';
+    public const PATTERN =
+        '~\{localtime\s+(\d{4}-\d{2}-\d{2})\s+(\d{1,2}:\d{2})(?:\s+([A-Za-z_]+(?:/[A-Za-z0-9_+\-]+){0,2}))?\s*\}~';
 
     /**
      * Replace each tag with a <time> element in the viewer's zone.
